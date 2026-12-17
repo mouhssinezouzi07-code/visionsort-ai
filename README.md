@@ -10,24 +10,31 @@ how machine learning and embedded control work together in a real system.
 **Current status:** Level 1 in progress — Python + OpenCV webcam colour detection.
 
 ## Roadmap
+
 - [ ] Level 1: Python + webcam, detect coloured objects (OpenCV)
 - [ ] Level 2: Collect my own dataset, train a classifier (scikit-learn)
 - [ ] Level 3: Virtual robot arm simulation that sorts what the camera sees
 - [ ] Level 4: Real hardware — ESP32 + servo arm, serial commands from Python
 - [ ] Level 5: Dashboard, logging, accuracy report, demo video
+- [ ] Level 6: Active learning — low-confidence objects go to the reject bin, get labelled, join the dataset, and the model retrains and improves over time
+- [ ] Level 7: Voice commands — talk to the robot, with whitelist-validated commands
 
-Optional AI layers after the core works: unknown-object reject bin, YOLO detection,
-voice commands, and an LLM assistant for sorting rules. The LLM will never move
+Signature layers after the core works: active learning (low-confidence objects go
+to the reject bin, get labelled, join the dataset, and the model retrains and
+improves over time), then voice commands. Any AI assistant layer will never move
 motors directly; validated classic code stays in control.
 
 ## Run (Level 1)
+
 ```bash
 pip install -r requirements.txt
 python src/level1_color_detect.py
 ```
+
 Show a red, green, or blue object to the webcam. Press `q` to quit.
 
 ## Project structure
+
 ```text
 src/level1_color_detect.py   Level 1 colour detection
 data/                        Collected dataset images (kept local for now)
