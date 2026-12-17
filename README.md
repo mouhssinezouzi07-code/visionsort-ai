@@ -3,8 +3,9 @@
 AI-powered sorting system: a camera sees an object, a machine-learning model classifies it,
 and a (first virtual, later real servo) robot arm sorts it into the right bin.
 
-Built by Mouhssine as a mechatronics + AI portfolio project for a master's in
-AI-driven Mechatronics and Robotics (Leibniz University Hannover) and Werkstudent applications.
+Built by Mouhssine, a mechatronics engineering student interested in AI,
+computer vision, and robotics. This is a long-term portfolio project exploring
+how machine learning and embedded control work together in a real system.
 
 **Current status:** Level 1 in progress — Python + OpenCV webcam colour detection.
 
